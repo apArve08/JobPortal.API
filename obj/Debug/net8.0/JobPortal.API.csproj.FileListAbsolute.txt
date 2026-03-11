@@ -115,3 +115,4 @@
 /Users/ap/jobs/JobPortal.API/obj/Debug/net8.0/JobPortal.API.pdb
 /Users/ap/jobs/JobPortal.API/obj/Debug/net8.0/JobPortal.API.genruntimeconfig.cache
 /Users/ap/jobs/JobPortal.API/obj/Debug/net8.0/ref/JobPortal.API.dll
+/Users/ap/jobs/JobPortal.API/obj/Debug/net8.0/JobPortal.API.sourcelink.json

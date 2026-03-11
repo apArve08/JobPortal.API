@@ -68,13 +68,15 @@ public class UploadsController : BaseApiController
         return Success(new { fileName }, "Résumé uploaded successfully.");
     }
 
-    // ── GET /api/uploads/resume/{filename}  (any authenticated user) ──────
+    // ── GET /api/uploads/resume/{filename}  (public — no auth needed) ───────
     /// <summary>
-    /// Stream a stored résumé file. Requires authentication so random
-    /// visitors can't enumerate résumés.
+    /// Stream a stored résumé file. No auth required because the filename
+    /// already contains a GUID component that makes enumeration infeasible.
+    /// This allows browsers to open PDFs directly in a new tab without
+    /// needing to forward a Bearer token.
     /// </summary>
     [HttpGet("resume/{filename}")]
-    [Authorize]
+    [AllowAnonymous]
     public IActionResult GetResume(string filename)
     {
         // Strip directory components to prevent path traversal
